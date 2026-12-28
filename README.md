@@ -3,8 +3,8 @@ Aerodynaic and Simulation Lead in National Aeromodelling Competition DDC 12th Ed
 SAEISS Drone Development Challenge (DDC) — Fixed-Wing UAV
 
 Role: Aerodynamic Analysis & Simulation Lead | Team: Team Alaris, IEM Kolkata
-Achievement: All India Rank (AIR) 7 — 12th SAEISS Drone Development Challenge [1] (https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMYgXtFveEkKir1T-jZwhSjFGhNosdcFng)
-End-to-end aerodynamic modeling, Computational Fluid Dynamics (CFD), structural Finite Element Analysis (FEA), and flight-dynamics optimization for a payload-carrying fixed-wing unmanned aircraft. [1] (https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMYgXtFveEkKir1T-jZwhSjFGhNosdcFng)
+Achievement: All India Rank (AIR) 7 — 12th SAEISS Drone Development Challenge 
+End-to-end aerodynamic modeling, Computational Fluid Dynamics (CFD), structural Finite Element Analysis (FEA), and flight-dynamics optimization for a payload-carrying fixed-wing unmanned aircraft. 
 
 1. Aircraft & Flight Envelope Specifications
 
